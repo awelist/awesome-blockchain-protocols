@@ -30,6 +30,7 @@
 - **[Ethereum Whitepaper](https://ethereum.org/en/whitepaper/)** - The foundational document for Ethereum, outlining its vision as a decentralized smart contract platform.
 
 ## Layer 1 Protocols
+- [Solana Mint/Program Monitor (n8n)](https://github.com/DeusAcc/n8n-solana-mint-monitor) - Free n8n workflow: watches an SPL mint or Solana program ID and alerts on Telegram when a new transaction shows up, no external database, ready in 5 minutes.
 
 - **[Bitcoin (BTC)](https://bitcoin.org/)** - The first and most well-known blockchain protocol, based on proof of work (PoW).
 - **[Ethereum (ETH)](https://ethereum.org/)** - A smart contract platform that supports decentralized applications (dApps) using Solidity.
