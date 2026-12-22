@@ -39,6 +39,7 @@
 - **[Avalanche (AVAX)](https://avax.network/)** - A high-performance Layer 1 blockchain known for its consensus protocol, Avalanche Consensus.
 - **[Solana (SOL)](https://solana.com/)** - A high-throughput blockchain protocol supporting smart contracts and dApps.
 - **[Algorand (ALGO)](https://www.algorand.com/)** - A Layer 1 blockchain protocol using pure proof of stake (PPoS) for consensus.
+- **[UMIQO (UMIQ)](https://umiqo.technology/docs)** - A Layer 1 protocol for native UMIQ transfers that requires Ed25519 and ML-DSA-65 signatures from validators.
 
 ## Layer 2 Solutions
 
